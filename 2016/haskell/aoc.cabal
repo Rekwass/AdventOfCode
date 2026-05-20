@@ -44,6 +44,7 @@ library
       Days.Day19
       Days.Day20
       Days.Day21
+      Days.Day22
       Lib.Algorithm
       Lib.Cipher
       Lib.MyDialog

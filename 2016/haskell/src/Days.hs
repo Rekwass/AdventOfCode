@@ -21,3 +21,4 @@ import Days.Day18 as X
 import Days.Day19 as X
 import Days.Day20 as X
 import Days.Day21 as X
+import Days.Day22 as X
