@@ -223,4 +223,6 @@ aoc 21  1 = day21a
 aoc 21  2 = day21b
 aoc 22  1 = day22a
 aoc 22  2 = day22b
+aoc 23  1 = day23a
+aoc 23  2 = day23b
 aoc _  _ = const "Not implemented yet!"
